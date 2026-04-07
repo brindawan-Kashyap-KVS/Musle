@@ -1,0 +1,7 @@
+{
+  "name": "MuscleVision AI",
+  "description": "Advanced muscle mass detection and body composition analysis using AI-powered visual recognition.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
